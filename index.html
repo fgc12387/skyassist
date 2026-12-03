@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyAssist · 下载中心</title>
+<style>
+  :root{
+    --bg:#070b14; --panel:#0f1622; --panel2:#141d2b; --edge:#2a3854;
+    --text:#eef6ff; --row:#dce6f5; --dim:#93a2bc; --faint:#6b7a94;
+    --accent:#e8c87a; --ok:#8fe7b4;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:radial-gradient(1200px 600px at 80% -10%, #16233a 0%, var(--bg) 60%);
+    color:var(--text); font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;
+    min-height:100vh; padding:40px 20px 80px;
+  }
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+  h1{font-size:26px;margin:0;letter-spacing:.5px}
+  .ver{color:var(--accent);font-size:13px}
+  .sub{color:var(--dim);font-size:13px;margin:6px 0 30px}
+  .card{
+    background:var(--panel); border:1px solid var(--edge); border-radius:14px;
+    padding:18px 20px; margin-bottom:14px; display:flex; align-items:center; gap:16px;
+    transition:.15s;
+  }
+  .card:hover{border-color:#3c4f72; background:var(--panel2)}
+  .icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:#111a28;border:1px solid var(--edge);font-size:20px;flex:none}
+  .info{flex:1;min-width:0}
+  .name{font-size:15px;color:var(--text);margin-bottom:4px}
+  .meta{font-size:12px;color:var(--faint)}
+  .btn{
+    flex:none; text-decoration:none; color:#07110f; background:var(--ok);
+    padding:10px 20px; border-radius:10px; font-size:13px; font-weight:700;
+  }
+  .btn.secondary{background:transparent;color:var(--row);border:1px solid var(--edge)}
+  h2{font-size:14px;color:var(--accent);margin:34px 0 12px;font-weight:700}
+  ul{margin:0;padding-left:20px;color:var(--dim);font-size:13px;line-height:2}
+  code{background:#111a28;padding:2px 6px;border-radius:5px;color:var(--accent);font-size:12px}
+  .note{background:var(--panel);border:1px solid var(--edge);border-left:3px solid var(--accent);
+    border-radius:10px;padding:14px 16px;color:var(--dim);font-size:12.5px;line-height:1.9}
+  footer{margin-top:40px;color:var(--faint);font-size:11.5px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>SkyAssist</h1>
+    <span class="ver">下载中心 · 2026-12-03</span>
+  </header>
+  <div class="sub">光遇客户端上报剥离工具 · Windows / Android</div>
+
+  <h2>Android（免 Root）</h2>
+  <div class="card">
+    <div class="icon">📱</div>
+    <div class="info">
+      <div class="name">SkyAssist v2.3 · 免 Root 版</div>
+      <div class="meta">APK · 41 KB · 需要卡密激活 · 本地 DNS 拦截，不需要 Root</div>
+    </div>
+    <a class="btn" href="SkyAssist-v2.3.apk" download>下载</a>
+  </div>
+
+  <h2>Windows</h2>
+  <div class="card">
+    <div class="icon">🖥️</div>
+    <div class="info">
+      <div class="name">SkyAssist v1.9（免安装）</div>
+      <div class="meta">EXE · 1.5 MB · 需卡密 · 启动自动检查更新</div>
+    </div>
+    <a class="btn" href="SkyAssist.exe" download>下载</a>
+  </div>
+
+  <div class="card">
+    <div class="icon">⚙️</div>
+    <div class="info">
+      <div class="name">安装程序 v1.9</div>
+      <div class="meta">EXE · 1.7 MB · 装到用户目录，自动建快捷方式，可一键卸载</div>
+    </div>
+    <a class="btn secondary" href="Setup-SkyAssist.exe" download>下载</a>
+  </div>
+
+  <h2>卡密激活</h2>
+  <ul>
+    <li>首次运行会要求输入卡密，格式 <code>SKY-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX</code></li>
+    <li>卡密本地离线校验（HMAC 签名），不联网也能验证</li>
+    <li>输入一次后自动保存在配置里，下次直接进</li>
+    <li>过期或无效会提示原因并退出</li>
+  </ul>
+
+  <h2>云更新</h2>
+  <ul>
+    <li>Windows 启动时自动读取 <code>version.json</code>，有新版本自动下载替换并重启</li>
+    <li>Android 每次启动检查版本，弹窗提示「发现新版本」→ 点去下载</li>
+  </ul>
+  <h2>Android 使用步骤</h2>
+  <ul>
+    <li>安装 APK（允许未知来源）</li>
+    <li>打开 → 点「开启免 Root 拦截」</li>
+    <li>系统弹「连接请求」→ 允许（只需一次）</li>
+    <li>状态变绿「拦截中」→ 进游戏</li>
+    <li>需要游戏内面板 → 授予「显示在其他应用上层」→ 点「游戏内悬浮面板」</li>
+    <li>面板上的 <code>—</code> 收成小球，点小球恢复；<code>×</code> 关闭</li>
+  </ul>
+
+  <h2>验证拦截是否生效</h2>
+  <ul>
+    <li>App → 设置 → <code>DNS 自检</code></li>
+    <li>白名单域名（protocol.unisdk.netease.com）应解析出真实 IP</li>
+    <li>黑名单域名（sigma-*）应解析为 <code>0.0.0.0</code></li>
+  </ul>
+
+  <h2>说明</h2>
+  <div class="note">
+    · 拦截端点来自 <code>libBootloader.so</code> 逆向：sigma-lgd / sigma-devwatcher / sigma-clientaction /
+    fp.ps.netease.com / backtrace.io<br>
+    · 登录域名自动放行，不影响进游戏<br>
+    · 免 Root 版只接管 DNS，不修改系统文件，卸载即完全恢复<br>
+    · 小米/华为建议在电池优化里设为「无限制」，避免 VPN 被系统回收
+  </div>
+
+  <footer>SkyAssist · 仅供自用测试</footer>
+</div>
+</body>
+</html>

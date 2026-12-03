@@ -1,0 +1,5 @@
+{
+  "windows": { "version": "1.9", "url": "SkyAssist.exe", "size": 1506304, "sha256": "f11f88cb91531f349b8c2901df72202b1da99be377c24efe901de849d885f5d0", "notes": "强制在线 + 响应签名校验" },
+  "android": { "version": "2.3", "url": "SkyAssist-v2.3.apk", "size": 41769, "notes": "强制在线 · R8 混淆 · 设备绑定" },
+  "updated": "2026-12-04 00:22:20"
+}
