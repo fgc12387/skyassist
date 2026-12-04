@@ -1,5 +1,5 @@
 {
-  "windows": { "version": "2.1", "url": "SkyAssist.exe", "size": 1524736, "sha256": "c7e1e255251241ad6a1d6b1588fe7f2fcf52edeae5a670ca445a2a85c54ab070", "notes": "隐身+内存防护+响应改写" },
-  "android": { "version": "2.4", "url": "SkyAssist-v2.4.apk", "size": 45865, "notes": "双域名互备 · R8 混淆 · 设备绑定" },
-  "updated": "2026-12-04 19:30:59"
+  "windows": { "version": "2.2", "url": "Setup-SkyAssist.exe", "size": 1891840, "sha256": "ce7a4b40c54ae782da32378596d3209472506e0b98ca92df9b2f47db7e2007ef", "notes": "" },
+  "android": { "version": "2.5", "url": "SkyAssist-v2.5.apk", "size": 45865, "notes": "stopped" },
+  "updated": "2026-12-04 20:36:04"
 }
