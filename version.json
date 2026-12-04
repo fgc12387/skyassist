@@ -1,5 +1,6 @@
 {
-  "windows": { "version": "2.2", "url": "Setup-SkyAssist.exe", "size": 1891840, "sha256": "ce7a4b40c54ae782da32378596d3209472506e0b98ca92df9b2f47db7e2007ef", "notes": "" },
+  "windows": { "version": "2.4", "url": "Setup-SkyAssist.exe", "size": 1897472, "sha256": "7b50bd4a0341c714f710a42b89d142bb5e530f18ec749cb27b57754f9aadda6f", "notes": "" },
   "android": { "version": "2.5", "url": "SkyAssist-v2.5.apk", "size": 45865, "notes": "stopped" },
-  "updated": "2026-12-04 20:36:04"
+  "license_url": "https://skyassist.serveousercontent.com",
+  "updated": "2026-12-04 23:23:36"
 }
